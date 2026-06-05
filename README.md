@@ -17,6 +17,7 @@ Games Included
 4. Catch Block
 
 Circuit Diagram
+<img width="938" height="658" alt="image" src="https://github.com/user-attachments/assets/40850100-2b48-4389-9ced-80e5c362cb5c" />
 
 
 Project Image
